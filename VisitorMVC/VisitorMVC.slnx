@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/Libraries/">
+    <Project Path="VisitorMVC.Core/VisitorMVC.Core.csproj" />
+  </Folder>
+  <Folder Name="/Presentation/">
+    <Project Path="VisitorMVC/VisitorMVC.csproj" />
+  </Folder>
+</Solution>

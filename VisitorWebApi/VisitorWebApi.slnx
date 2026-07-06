@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/Libraries/">
+    <Project Path="VisitorWebApi.Core/VisitorWebApi.Core.csproj" />
+    <Project Path="VisitorWebApi.Data/VisitorWebApi.Data.csproj" />
+    <Project Path="VisitorWebApi.Utilities/VisitorWebApi.Utilities.csproj" />
+  </Folder>
+  <Folder Name="/Presentation/">
+    <Project Path="VisitorWebApi/VisitorWebApi.csproj" />
+  </Folder>
+</Solution>

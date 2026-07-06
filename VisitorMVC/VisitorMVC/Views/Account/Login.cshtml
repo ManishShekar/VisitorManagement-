@@ -1,0 +1,66 @@
+﻿@{
+    ViewData["Title"] = "Login";
+}
+
+<style>
+
+    .login-box {
+        width: 300px;
+        margin: 100px auto;
+    }
+
+    input {
+        width: 100%;
+        padding: 8px;
+        margin-top: 10px;
+    }
+
+    button {
+        width: 100%;
+        padding: 8px;
+        margin-top: 15px;
+    }
+
+    .error {
+        color: red;
+        font-size: 13px;
+    }
+
+</style>
+
+<div class="login-box">
+
+    <h2>Login</h2>
+
+    <div>
+
+        <input type="text"
+               id="username"
+               placeholder="Enter Username" />
+
+        <span id="errUsername"
+              class="error"></span>
+
+    </div>
+
+    <div>
+
+        <input type="password"
+               id="password"
+               placeholder="Enter Password" />
+
+        <span id="errPassword"
+              class="error"></span>
+
+    </div>
+
+    <button type="button"
+            onclick="loginUser(event)">
+        Login
+    </button>
+
+</div>
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+<script src="~/js/Login.js"></script>

@@ -1,0 +1,244 @@
+2026-05-27 12:20:47.937 +05:30 [INF] User profile is available. Using 'C:\Users\TP-User\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-05-27 12:20:48.205 +05:30 [INF] Now listening on: https://localhost:7086
+2026-05-27 12:20:48.206 +05:30 [INF] Now listening on: http://localhost:5013
+2026-05-27 12:20:48.249 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-05-27 12:20:48.249 +05:30 [INF] Hosting environment: Development
+2026-05-27 12:20:48.249 +05:30 [INF] Content root path: C:\Users\TP-User\Desktop\VISITOR_PROJECT\MVC\VisitorMVC\VisitorMVC
+2026-05-27 12:20:50.445 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7086/ - null null
+2026-05-27 12:20:50.623 +05:30 [INF] Executing endpoint 'MVC.Controllers.AccountController.Login (VisitorMVC)'
+2026-05-27 12:20:50.650 +05:30 [INF] Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller MVC.Controllers.AccountController (VisitorMVC).
+2026-05-27 12:20:50.662 +05:30 [INF] Executing ViewResult, running view Login.
+2026-05-27 12:20:50.766 +05:30 [INF] Accessing expired session, Key:d50a6d77-fbe8-9e2a-b3c9-3c086706ad0d
+2026-05-27 12:20:50.849 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7086/lib/bootstrap/dist/css/bootstrap.min.css - null null
+2026-05-27 12:20:50.851 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7086/css/site.css?v=wHQyJJfSifRu6svvqDVtxhrSI5PPiP7VjxCLfvxw0wY - null null
+2026-05-27 12:20:50.853 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7086/AssessmentMVC.styles.css - null null
+2026-05-27 12:20:50.856 +05:30 [INF] Executed ViewResult - view Login executed in 188.6707ms.
+2026-05-27 12:20:50.862 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7086/lib/jquery/dist/jquery.min.js - null null
+2026-05-27 12:20:50.867 +05:30 [INF] Executed action MVC.Controllers.AccountController.Login (VisitorMVC) in 215.8123ms
+2026-05-27 12:20:50.867 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7086/AssessmentMVC.styles.css - 404 0 null 15.4585ms
+2026-05-27 12:20:50.868 +05:30 [INF] Executed endpoint 'MVC.Controllers.AccountController.Login (VisitorMVC)'
+2026-05-27 12:20:50.869 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7086/AssessmentMVC.styles.css, Response status code: 404
+2026-05-27 12:20:50.879 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7086/js/Login.js - null null
+2026-05-27 12:20:50.881 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7086/lib/bootstrap/dist/js/bootstrap.bundle.min.js - null null
+2026-05-27 12:20:50.883 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7086/js/site.js?v=hRQyftXiu1lLX2P9Ly9xa4gHJgLeR1uGN5qegUobtGo - null null
+2026-05-27 12:20:50.887 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7086/_framework/aspnetcore-browser-refresh.js - null null
+2026-05-27 12:20:50.888 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7086/ - 200 null text/html; charset=utf-8 457.4549ms
+2026-05-27 12:20:50.889 +05:30 [INF] Sending file. Request path: '/js/site.js'. Physical path: 'C:\Users\TP-User\Desktop\VISITOR_PROJECT\MVC\VisitorMVC\VisitorMVC\wwwroot\js\site.js'
+2026-05-27 12:20:50.890 +05:30 [INF] Sending file. Request path: '/css/site.css'. Physical path: 'C:\Users\TP-User\Desktop\VISITOR_PROJECT\MVC\VisitorMVC\VisitorMVC\wwwroot\css\site.css'
+2026-05-27 12:20:50.890 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7086/js/site.js?v=hRQyftXiu1lLX2P9Ly9xa4gHJgLeR1uGN5qegUobtGo - 200 231 text/javascript 6.3972ms
+2026-05-27 12:20:50.890 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7086/css/site.css?v=wHQyJJfSifRu6svvqDVtxhrSI5PPiP7VjxCLfvxw0wY - 200 818 text/css 38.4175ms
+2026-05-27 12:20:50.891 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7086/_vs/browserLink - null null
+2026-05-27 12:20:50.894 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7086/_framework/aspnetcore-browser-refresh.js - 200 14925 application/javascript; charset=utf-8 7.2941ms
+2026-05-27 12:20:50.945 +05:30 [INF] Sending file. Request path: '/lib/bootstrap/dist/css/bootstrap.min.css'. Physical path: 'C:\Users\TP-User\Desktop\VISITOR_PROJECT\MVC\VisitorMVC\VisitorMVC\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css'
+2026-05-27 12:20:50.946 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7086/lib/bootstrap/dist/css/bootstrap.min.css - 200 232803 text/css 96.7613ms
+2026-05-27 12:20:50.985 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7086/_vs/browserLink - 200 null text/javascript; charset=UTF-8 93.9602ms
+2026-05-27 12:20:51.026 +05:30 [INF] Sending file. Request path: '/js/Login.js'. Physical path: 'C:\Users\TP-User\Desktop\VISITOR_PROJECT\MVC\VisitorMVC\VisitorMVC\wwwroot\js\Login.js'
+2026-05-27 12:20:51.026 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7086/js/Login.js - 200 2477 text/javascript 146.9778ms
+2026-05-27 12:20:51.056 +05:30 [INF] Sending file. Request path: '/lib/bootstrap/dist/js/bootstrap.bundle.min.js'. Physical path: 'C:\Users\TP-User\Desktop\VISITOR_PROJECT\MVC\VisitorMVC\VisitorMVC\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js'
+2026-05-27 12:20:51.056 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7086/lib/bootstrap/dist/js/bootstrap.bundle.min.js - 200 80721 text/javascript 175.6842ms
+2026-05-27 12:20:51.104 +05:30 [INF] Sending file. Request path: '/lib/jquery/dist/jquery.min.js'. Physical path: 'C:\Users\TP-User\Desktop\VISITOR_PROJECT\MVC\VisitorMVC\VisitorMVC\wwwroot\lib\jquery\dist\jquery.min.js'
+2026-05-27 12:20:51.105 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7086/lib/jquery/dist/jquery.min.js - 200 87533 text/javascript 243.1123ms
+2026-05-27 12:20:51.192 +05:30 [INF] Request starting HTTP/1.1 GET https://localhost:7086/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map - null null
+2026-05-27 12:20:51.220 +05:30 [INF] Sending file. Request path: '/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map'. Physical path: 'C:\Users\TP-User\Desktop\VISITOR_PROJECT\MVC\VisitorMVC\VisitorMVC\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map'
+2026-05-27 12:20:51.221 +05:30 [INF] Request finished HTTP/1.1 GET https://localhost:7086/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map - 200 332090 text/plain 29.4459ms
+2026-05-27 12:21:20.123 +05:30 [INF] User profile is available. Using 'C:\Users\TP-User\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-05-27 12:21:20.451 +05:30 [INF] Now listening on: https://localhost:7086
+2026-05-27 12:21:20.452 +05:30 [INF] Now listening on: http://localhost:5013
+2026-05-27 12:21:20.502 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-05-27 12:21:20.502 +05:30 [INF] Hosting environment: Development
+2026-05-27 12:21:20.502 +05:30 [INF] Content root path: C:\Users\TP-User\Desktop\VISITOR_PROJECT\MVC\VisitorMVC\VisitorMVC
+2026-05-27 12:21:21.278 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7086/ - null null
+2026-05-27 12:21:21.424 +05:30 [INF] Executing endpoint 'MVC.Controllers.AccountController.Login (VisitorMVC)'
+2026-05-27 12:21:21.454 +05:30 [INF] Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller MVC.Controllers.AccountController (VisitorMVC).
+2026-05-27 12:21:21.466 +05:30 [INF] Executing ViewResult, running view Login.
+2026-05-27 12:21:21.567 +05:30 [INF] Accessing expired session, Key:d50a6d77-fbe8-9e2a-b3c9-3c086706ad0d
+2026-05-27 12:21:21.612 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7086/AssessmentMVC.styles.css - null null
+2026-05-27 12:21:21.613 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7086/_framework/aspnetcore-browser-refresh.js - null null
+2026-05-27 12:21:21.615 +05:30 [INF] Executed ViewResult - view Login executed in 143.8266ms.
+2026-05-27 12:21:21.626 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7086/_framework/aspnetcore-browser-refresh.js - 200 14925 application/javascript; charset=utf-8 12.3204ms
+2026-05-27 12:21:21.629 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7086/AssessmentMVC.styles.css - 404 0 null 17.2193ms
+2026-05-27 12:21:21.630 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7086/AssessmentMVC.styles.css, Response status code: 404
+2026-05-27 12:21:21.637 +05:30 [INF] Executed action MVC.Controllers.AccountController.Login (VisitorMVC) in 181.7365ms
+2026-05-27 12:21:21.638 +05:30 [INF] Executed endpoint 'MVC.Controllers.AccountController.Login (VisitorMVC)'
+2026-05-27 12:21:21.648 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7086/ - 200 null text/html; charset=utf-8 380.1136ms
+2026-05-27 12:21:21.654 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7086/_vs/browserLink - null null
+2026-05-27 12:21:21.703 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7086/_vs/browserLink - 200 null text/javascript; charset=UTF-8 48.5405ms
+2026-05-27 12:21:21.764 +05:30 [INF] Request starting HTTP/1.1 GET https://localhost:7086/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map - null null
+2026-05-27 12:21:21.796 +05:30 [INF] Sending file. Request path: '/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map'. Physical path: 'C:\Users\TP-User\Desktop\VISITOR_PROJECT\MVC\VisitorMVC\VisitorMVC\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map'
+2026-05-27 12:21:21.796 +05:30 [INF] Request finished HTTP/1.1 GET https://localhost:7086/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map - 200 332090 text/plain 32.2238ms
+2026-05-27 12:44:55.550 +05:30 [INF] User profile is available. Using 'C:\Users\TP-User\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-05-27 12:44:55.804 +05:30 [INF] Now listening on: https://localhost:7086
+2026-05-27 12:44:55.805 +05:30 [INF] Now listening on: http://localhost:5013
+2026-05-27 12:44:55.846 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-05-27 12:44:55.846 +05:30 [INF] Hosting environment: Development
+2026-05-27 12:44:55.846 +05:30 [INF] Content root path: C:\Users\TP-User\Desktop\VISITOR_PROJECT\MVC\VisitorMVC\VisitorMVC
+2026-05-27 12:44:57.295 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7086/ - null null
+2026-05-27 12:44:57.425 +05:30 [INF] Executing endpoint 'MVC.Controllers.AccountController.Login (VisitorMVC)'
+2026-05-27 12:44:57.454 +05:30 [INF] Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller MVC.Controllers.AccountController (VisitorMVC).
+2026-05-27 12:44:57.464 +05:30 [INF] Executing ViewResult, running view Login.
+2026-05-27 12:44:57.554 +05:30 [INF] Accessing expired session, Key:d50a6d77-fbe8-9e2a-b3c9-3c086706ad0d
+2026-05-27 12:44:57.599 +05:30 [INF] Executed ViewResult - view Login executed in 131.841ms.
+2026-05-27 12:44:57.599 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7086/AssessmentMVC.styles.css - null null
+2026-05-27 12:44:57.599 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7086/_framework/aspnetcore-browser-refresh.js - null null
+2026-05-27 12:44:57.607 +05:30 [INF] Executed action MVC.Controllers.AccountController.Login (VisitorMVC) in 151.9769ms
+2026-05-27 12:44:57.607 +05:30 [INF] Executed endpoint 'MVC.Controllers.AccountController.Login (VisitorMVC)'
+2026-05-27 12:44:57.609 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7086/AssessmentMVC.styles.css - 404 0 null 9.4561ms
+2026-05-27 12:44:57.611 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7086/AssessmentMVC.styles.css, Response status code: 404
+2026-05-27 12:44:57.622 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7086/_framework/aspnetcore-browser-refresh.js - 200 14925 application/javascript; charset=utf-8 22.3066ms
+2026-05-27 12:44:57.625 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7086/ - 200 null text/html; charset=utf-8 343.2752ms
+2026-05-27 12:44:57.630 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7086/_vs/browserLink - null null
+2026-05-27 12:44:57.670 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7086/_vs/browserLink - 200 null text/javascript; charset=UTF-8 40.0268ms
+2026-05-27 12:44:57.741 +05:30 [INF] Request starting HTTP/1.1 GET https://localhost:7086/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map - null null
+2026-05-27 12:44:57.764 +05:30 [INF] Sending file. Request path: '/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map'. Physical path: 'C:\Users\TP-User\Desktop\VISITOR_PROJECT\MVC\VisitorMVC\VisitorMVC\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map'
+2026-05-27 12:44:57.765 +05:30 [INF] Request finished HTTP/1.1 GET https://localhost:7086/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map - 200 332090 text/plain 23.3108ms
+2026-05-27 12:48:04.850 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7086/Visitor/Create - null null
+2026-05-27 12:48:04.859 +05:30 [INF] Executing endpoint 'MVC.Controllers.VisitorController.Create (VisitorMVC)'
+2026-05-27 12:48:04.861 +05:30 [INF] Route matched with {action = "Create", controller = "Visitor"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Create() on controller MVC.Controllers.VisitorController (VisitorMVC).
+2026-05-27 12:48:04.863 +05:30 [INF] Accessing expired session, Key:d50a6d77-fbe8-9e2a-b3c9-3c086706ad0d
+2026-05-27 12:48:04.867 +05:30 [INF] Executing RedirectResult, redirecting to /.
+2026-05-27 12:48:04.867 +05:30 [INF] Executed action MVC.Controllers.VisitorController.Create (VisitorMVC) in 6.1499ms
+2026-05-27 12:48:04.867 +05:30 [INF] Executed endpoint 'MVC.Controllers.VisitorController.Create (VisitorMVC)'
+2026-05-27 12:48:04.868 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7086/Visitor/Create - 302 null null 18.7643ms
+2026-05-27 12:48:05.034 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7086/_framework/aspnetcore-browser-refresh.js - null null
+2026-05-27 12:48:05.035 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7086/_framework/aspnetcore-browser-refresh.js - 200 14925 application/javascript; charset=utf-8 0.7981ms
+2026-05-27 17:52:32.950 +05:30 [INF] User profile is available. Using 'C:\Users\TP-User\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-05-27 17:52:33.227 +05:30 [INF] Now listening on: https://localhost:7086
+2026-05-27 17:52:33.228 +05:30 [INF] Now listening on: http://localhost:5013
+2026-05-27 17:52:33.286 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-05-27 17:52:33.286 +05:30 [INF] Hosting environment: Development
+2026-05-27 17:52:33.286 +05:30 [INF] Content root path: C:\Users\TP-User\Desktop\VISITOR_PROJECT\MVC\VisitorMVC\VisitorMVC
+2026-05-27 17:52:34.896 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7086/ - null null
+2026-05-27 17:52:35.063 +05:30 [INF] Executing endpoint 'MVC.Controllers.AccountController.Login (VisitorMVC)'
+2026-05-27 17:52:35.090 +05:30 [INF] Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller MVC.Controllers.AccountController (VisitorMVC).
+2026-05-27 17:52:35.102 +05:30 [INF] Executing ViewResult, running view Login.
+2026-05-27 17:52:35.271 +05:30 [INF] Executed ViewResult - view Login executed in 167.5626ms.
+2026-05-27 17:52:35.278 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7086/AssessmentMVC.styles.css - null null
+2026-05-27 17:52:35.278 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7086/js/Login.js - null null
+2026-05-27 17:52:35.279 +05:30 [INF] Executed action MVC.Controllers.AccountController.Login (VisitorMVC) in 188.5381ms
+2026-05-27 17:52:35.318 +05:30 [INF] Executed endpoint 'MVC.Controllers.AccountController.Login (VisitorMVC)'
+2026-05-27 17:52:35.322 +05:30 [INF] The file /js/Login.js was not modified
+2026-05-27 17:52:35.351 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7086/AssessmentMVC.styles.css - 404 0 null 44.9565ms
+2026-05-27 17:52:35.352 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7086/js/Login.js - 304 null text/javascript 74.5535ms
+2026-05-27 17:52:35.353 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7086/AssessmentMVC.styles.css, Response status code: 404
+2026-05-27 17:52:35.357 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7086/ - 200 null text/html; charset=utf-8 472.0968ms
+2026-05-27 17:52:35.372 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7086/_vs/browserLink - null null
+2026-05-27 17:52:35.389 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7086/_framework/aspnetcore-browser-refresh.js - null null
+2026-05-27 17:52:35.395 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7086/_framework/aspnetcore-browser-refresh.js - 200 14925 application/javascript; charset=utf-8 6.3294ms
+2026-05-27 17:52:35.443 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7086/_vs/browserLink - 200 null text/javascript; charset=UTF-8 70.3325ms
+2026-05-27 17:52:35.485 +05:30 [INF] Request starting HTTP/1.1 GET https://localhost:7086/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map - null null
+2026-05-27 17:52:35.541 +05:30 [INF] Sending file. Request path: '/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map'. Physical path: 'C:\Users\TP-User\Desktop\VISITOR_PROJECT\MVC\VisitorMVC\VisitorMVC\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map'
+2026-05-27 17:52:35.542 +05:30 [INF] Request finished HTTP/1.1 GET https://localhost:7086/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map - 200 332090 text/plain 57.9348ms
+2026-05-27 17:52:46.869 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7086/Account/SaveSession - application/x-www-form-urlencoded; charset=UTF-8 31
+2026-05-27 17:52:46.871 +05:30 [INF] Executing endpoint 'MVC.Controllers.AccountController.SaveSession (VisitorMVC)'
+2026-05-27 17:52:46.880 +05:30 [INF] Route matched with {action = "SaveSession", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult SaveSession(System.String, System.String) on controller MVC.Controllers.AccountController (VisitorMVC).
+2026-05-27 17:52:46.899 +05:30 [INF] Executing StatusCodeResult, setting HTTP status code 200
+2026-05-27 17:52:46.899 +05:30 [INF] Executed action MVC.Controllers.AccountController.SaveSession (VisitorMVC) in 18.889ms
+2026-05-27 17:52:46.899 +05:30 [INF] Executed endpoint 'MVC.Controllers.AccountController.SaveSession (VisitorMVC)'
+2026-05-27 17:52:46.900 +05:30 [INF] Session started; Key:ffdc74e5-968b-18ff-40a0-389f80a29310, Id:2271e8ff-576a-1595-7be7-707fd6a7b7ba
+2026-05-27 17:52:46.903 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7086/Account/SaveSession - 200 0 null 34.2024ms
+2026-05-27 17:52:46.913 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7086/Visitor/MyRequests - null null
+2026-05-27 17:52:46.918 +05:30 [INF] Executing endpoint 'MVC.Controllers.VisitorController.MyRequests (VisitorMVC)'
+2026-05-27 17:52:46.919 +05:30 [INF] Route matched with {action = "MyRequests", controller = "Visitor"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult MyRequests() on controller MVC.Controllers.VisitorController (VisitorMVC).
+2026-05-27 17:52:46.922 +05:30 [INF] Executing ViewResult, running view MyRequests.
+2026-05-27 17:52:46.939 +05:30 [INF] Executed ViewResult - view MyRequests executed in 17.4888ms.
+2026-05-27 17:52:46.939 +05:30 [INF] Executed action MVC.Controllers.VisitorController.MyRequests (VisitorMVC) in 19.4687ms
+2026-05-27 17:52:46.939 +05:30 [INF] Executed endpoint 'MVC.Controllers.VisitorController.MyRequests (VisitorMVC)'
+2026-05-27 17:52:46.939 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7086/Visitor/MyRequests - 200 null text/html; charset=utf-8 26.3648ms
+2026-05-27 17:52:46.966 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7086/js/JqGrid/css/jquery-ui.css - null null
+2026-05-27 17:52:46.967 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7086/js/JqGrid/css/ui.jqgrid.css - null null
+2026-05-27 17:52:46.967 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7086/AssessmentMVC.styles.css - null null
+2026-05-27 17:52:46.967 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7086/js/JqGrid/js/jquery-ui.min.js - null null
+2026-05-27 17:52:46.968 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7086/js/JqGrid/js/grid.locale-en.js - null null
+2026-05-27 17:52:46.968 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7086/AssessmentMVC.styles.css - 404 0 null 0.9197ms
+2026-05-27 17:52:46.968 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7086/js/JqGrid/js/jquery.jqGrid.min.js - null null
+2026-05-27 17:52:46.968 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7086/AssessmentMVC.styles.css, Response status code: 404
+2026-05-27 17:52:46.968 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7086/js/myRequests.js - null null
+2026-05-27 17:52:47.099 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7086/_framework/aspnetcore-browser-refresh.js - null null
+2026-05-27 17:52:47.100 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7086/_vs/browserLink - null null
+2026-05-27 17:52:47.101 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7086/_framework/aspnetcore-browser-refresh.js - 200 14925 application/javascript; charset=utf-8 125.3691ms
+2026-05-27 17:52:47.101 +05:30 [INF] Sending file. Request path: '/js/JqGrid/css/ui.jqgrid.css'. Physical path: 'C:\Users\TP-User\Desktop\VISITOR_PROJECT\MVC\VisitorMVC\VisitorMVC\wwwroot\js\JqGrid\css\ui.jqgrid.css'
+2026-05-27 17:52:47.101 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7086/js/JqGrid/css/ui.jqgrid.css - 200 18556 text/css 134.4066ms
+2026-05-27 17:52:47.101 +05:30 [INF] Sending file. Request path: '/js/JqGrid/js/grid.locale-en.js'. Physical path: 'C:\Users\TP-User\Desktop\VISITOR_PROJECT\MVC\VisitorMVC\VisitorMVC\wwwroot\js\JqGrid\js\grid.locale-en.js'
+2026-05-27 17:52:47.102 +05:30 [INF] Sending file. Request path: '/js/myRequests.js'. Physical path: 'C:\Users\TP-User\Desktop\VISITOR_PROJECT\MVC\VisitorMVC\VisitorMVC\wwwroot\js\myRequests.js'
+2026-05-27 17:52:47.102 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7086/js/JqGrid/js/grid.locale-en.js - 200 5220 text/javascript 134.0894ms
+2026-05-27 17:52:47.102 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7086/js/myRequests.js - 200 4921 text/javascript 133.8301ms
+2026-05-27 17:52:47.102 +05:30 [INF] Sending file. Request path: '/js/JqGrid/css/jquery-ui.css'. Physical path: 'C:\Users\TP-User\Desktop\VISITOR_PROJECT\MVC\VisitorMVC\VisitorMVC\wwwroot\js\JqGrid\css\jquery-ui.css'
+2026-05-27 17:52:47.102 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7086/js/JqGrid/css/jquery-ui.css - 200 36507 text/css 136.5947ms
+2026-05-27 17:52:47.131 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7086/_vs/browserLink - 200 null text/javascript; charset=UTF-8 31.092ms
+2026-05-27 17:52:47.135 +05:30 [INF] Sending file. Request path: '/js/JqGrid/js/jquery-ui.min.js'. Physical path: 'C:\Users\TP-User\Desktop\VISITOR_PROJECT\MVC\VisitorMVC\VisitorMVC\wwwroot\js\JqGrid\js\jquery-ui.min.js'
+2026-05-27 17:52:47.135 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7086/js/JqGrid/js/jquery-ui.min.js - 200 239576 text/javascript 168.6012ms
+2026-05-27 17:52:47.215 +05:30 [INF] Sending file. Request path: '/js/JqGrid/js/jquery.jqGrid.min.js'. Physical path: 'C:\Users\TP-User\Desktop\VISITOR_PROJECT\MVC\VisitorMVC\VisitorMVC\wwwroot\js\JqGrid\js\jquery.jqGrid.min.js'
+2026-05-27 17:52:47.216 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7086/js/JqGrid/js/jquery.jqGrid.min.js - 200 389875 text/javascript 247.9597ms
+2026-05-27 17:52:47.310 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7086/js/JqGrid/img/ui-icons_056b93_256x240.png - null null
+2026-05-27 17:52:47.327 +05:30 [INF] Sending file. Request path: '/js/JqGrid/img/ui-icons_056b93_256x240.png'. Physical path: 'C:\Users\TP-User\Desktop\VISITOR_PROJECT\MVC\VisitorMVC\VisitorMVC\wwwroot\js\JqGrid\img\ui-icons_056b93_256x240.png'
+2026-05-27 17:52:47.327 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7086/js/JqGrid/img/ui-icons_056b93_256x240.png - 200 8572 image/png 17.0581ms
+2026-05-27 17:54:29.948 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7086/Visitor/Create - null null
+2026-05-27 17:54:29.958 +05:30 [INF] Executing endpoint 'MVC.Controllers.VisitorController.Create (VisitorMVC)'
+2026-05-27 17:54:29.961 +05:30 [INF] Route matched with {action = "Create", controller = "Visitor"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Create() on controller MVC.Controllers.VisitorController (VisitorMVC).
+2026-05-27 17:54:29.963 +05:30 [INF] Accessing expired session, Key:ffdc74e5-968b-18ff-40a0-389f80a29310
+2026-05-27 17:54:29.967 +05:30 [INF] Executing RedirectResult, redirecting to /.
+2026-05-27 17:54:29.967 +05:30 [INF] Executed action MVC.Controllers.VisitorController.Create (VisitorMVC) in 6.5493ms
+2026-05-27 17:54:29.968 +05:30 [INF] Executed endpoint 'MVC.Controllers.VisitorController.Create (VisitorMVC)'
+2026-05-27 17:54:29.968 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7086/Visitor/Create - 302 null null 20.1974ms
+2026-05-27 17:54:29.972 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7086/ - null null
+2026-05-27 17:54:29.976 +05:30 [INF] Executing endpoint 'MVC.Controllers.AccountController.Login (VisitorMVC)'
+2026-05-27 17:54:29.976 +05:30 [INF] Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller MVC.Controllers.AccountController (VisitorMVC).
+2026-05-27 17:54:29.976 +05:30 [INF] Executing ViewResult, running view Login.
+2026-05-27 17:54:29.978 +05:30 [INF] Accessing expired session, Key:ffdc74e5-968b-18ff-40a0-389f80a29310
+2026-05-27 17:54:29.979 +05:30 [INF] Executed ViewResult - view Login executed in 2.4598ms.
+2026-05-27 17:54:29.979 +05:30 [INF] Executed action MVC.Controllers.AccountController.Login (VisitorMVC) in 2.7759ms
+2026-05-27 17:54:29.979 +05:30 [INF] Executed endpoint 'MVC.Controllers.AccountController.Login (VisitorMVC)'
+2026-05-27 17:54:29.979 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7086/ - 200 null text/html; charset=utf-8 6.9308ms
+2026-05-27 17:54:30.005 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7086/AssessmentMVC.styles.css - null null
+2026-05-27 17:54:30.007 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7086/_framework/aspnetcore-browser-refresh.js - null null
+2026-05-27 17:54:30.007 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7086/_vs/browserLink - null null
+2026-05-27 17:54:30.008 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7086/AssessmentMVC.styles.css - 404 0 null 2.4641ms
+2026-05-27 17:54:30.008 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7086/AssessmentMVC.styles.css, Response status code: 404
+2026-05-27 17:54:30.055 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7086/_framework/aspnetcore-browser-refresh.js - 200 14925 application/javascript; charset=utf-8 48.1858ms
+2026-05-27 17:54:30.071 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7086/_vs/browserLink - 200 null text/javascript; charset=UTF-8 63.8602ms
+2026-05-27 17:54:34.419 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7086/Account/SaveSession - application/x-www-form-urlencoded; charset=UTF-8 31
+2026-05-27 17:54:34.422 +05:30 [INF] Executing endpoint 'MVC.Controllers.AccountController.SaveSession (VisitorMVC)'
+2026-05-27 17:54:34.422 +05:30 [INF] Route matched with {action = "SaveSession", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult SaveSession(System.String, System.String) on controller MVC.Controllers.AccountController (VisitorMVC).
+2026-05-27 17:54:34.424 +05:30 [INF] Accessing expired session, Key:ffdc74e5-968b-18ff-40a0-389f80a29310
+2026-05-27 17:54:34.424 +05:30 [INF] Executing StatusCodeResult, setting HTTP status code 200
+2026-05-27 17:54:34.424 +05:30 [INF] Executed action MVC.Controllers.AccountController.SaveSession (VisitorMVC) in 1.866ms
+2026-05-27 17:54:34.424 +05:30 [INF] Executed endpoint 'MVC.Controllers.AccountController.SaveSession (VisitorMVC)'
+2026-05-27 17:54:34.424 +05:30 [INF] Session started; Key:ffdc74e5-968b-18ff-40a0-389f80a29310, Id:406f402d-a3ed-101b-ea8a-0410d2ca73ce
+2026-05-27 17:54:34.425 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7086/Account/SaveSession - 200 0 null 5.7579ms
+2026-05-27 17:54:34.436 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7086/Visitor/MyRequests - null null
+2026-05-27 17:54:34.438 +05:30 [INF] Executing endpoint 'MVC.Controllers.VisitorController.MyRequests (VisitorMVC)'
+2026-05-27 17:54:34.438 +05:30 [INF] Route matched with {action = "MyRequests", controller = "Visitor"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult MyRequests() on controller MVC.Controllers.VisitorController (VisitorMVC).
+2026-05-27 17:54:34.438 +05:30 [INF] Executing ViewResult, running view MyRequests.
+2026-05-27 17:54:34.440 +05:30 [INF] Executed ViewResult - view MyRequests executed in 1.708ms.
+2026-05-27 17:54:34.440 +05:30 [INF] Executed action MVC.Controllers.VisitorController.MyRequests (VisitorMVC) in 1.9353ms
+2026-05-27 17:54:34.440 +05:30 [INF] Executed endpoint 'MVC.Controllers.VisitorController.MyRequests (VisitorMVC)'
+2026-05-27 17:54:34.440 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7086/Visitor/MyRequests - 200 null text/html; charset=utf-8 3.9875ms
+2026-05-27 17:54:34.454 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7086/AssessmentMVC.styles.css - null null
+2026-05-27 17:54:34.455 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7086/_framework/aspnetcore-browser-refresh.js - null null
+2026-05-27 17:54:34.455 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7086/_framework/aspnetcore-browser-refresh.js - 200 14925 application/javascript; charset=utf-8 0.6773ms
+2026-05-27 17:54:34.456 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7086/AssessmentMVC.styles.css - 404 0 null 0.79ms
+2026-05-27 17:54:34.456 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7086/_vs/browserLink - null null
+2026-05-27 17:54:34.457 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7086/AssessmentMVC.styles.css, Response status code: 404
+2026-05-27 17:54:34.465 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7086/_vs/browserLink - 200 null text/javascript; charset=UTF-8 9.5279ms
+2026-05-27 17:54:36.560 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7086/Visitor/Create - null null
+2026-05-27 17:54:36.566 +05:30 [INF] Executing endpoint 'MVC.Controllers.VisitorController.Create (VisitorMVC)'
+2026-05-27 17:54:36.566 +05:30 [INF] Route matched with {action = "Create", controller = "Visitor"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Create() on controller MVC.Controllers.VisitorController (VisitorMVC).
+2026-05-27 17:54:36.568 +05:30 [INF] Executing ViewResult, running view Create.
+2026-05-27 17:54:36.585 +05:30 [INF] Executed ViewResult - view Create executed in 18.4313ms.
+2026-05-27 17:54:36.585 +05:30 [INF] Executed action MVC.Controllers.VisitorController.Create (VisitorMVC) in 18.8595ms
+2026-05-27 17:54:36.585 +05:30 [INF] Executed endpoint 'MVC.Controllers.VisitorController.Create (VisitorMVC)'
+2026-05-27 17:54:36.586 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7086/Visitor/Create - 200 null text/html; charset=utf-8 25.4806ms
+2026-05-27 17:54:36.610 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7086/AssessmentMVC.styles.css - null null
+2026-05-27 17:54:36.611 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7086/js/create.js - null null
+2026-05-27 17:54:36.612 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7086/_framework/aspnetcore-browser-refresh.js - null null
+2026-05-27 17:54:36.613 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7086/_framework/aspnetcore-browser-refresh.js - 200 14925 application/javascript; charset=utf-8 1.6019ms
+2026-05-27 17:54:36.615 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7086/AssessmentMVC.styles.css - 404 0 null 4.6598ms
+2026-05-27 17:54:36.615 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7086/AssessmentMVC.styles.css, Response status code: 404
+2026-05-27 17:54:36.623 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7086/_vs/browserLink - null null
+2026-05-27 17:54:36.630 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7086/_vs/browserLink - 200 null text/javascript; charset=UTF-8 7.1259ms
+2026-05-27 17:54:36.692 +05:30 [INF] Sending file. Request path: '/js/create.js'. Physical path: 'C:\Users\TP-User\Desktop\VISITOR_PROJECT\MVC\VisitorMVC\VisitorMVC\wwwroot\js\Create.js'
+2026-05-27 17:54:36.692 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7086/js/create.js - 200 4988 text/javascript 81.6701ms
+2026-05-27 17:59:40.269 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7086/_framework/aspnetcore-browser-refresh.js - null null
+2026-05-27 17:59:40.270 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7086/_framework/aspnetcore-browser-refresh.js - 200 14925 application/javascript; charset=utf-8 1.5802ms
+2026-05-27 17:59:41.556 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7086/_framework/aspnetcore-browser-refresh.js - null null
+2026-05-27 17:59:41.557 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7086/_framework/aspnetcore-browser-refresh.js - 200 14925 application/javascript; charset=utf-8 0.4986ms

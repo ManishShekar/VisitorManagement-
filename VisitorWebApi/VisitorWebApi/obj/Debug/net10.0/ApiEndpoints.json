@@ -1,0 +1,134 @@
+[
+  {
+    "ContainingType": "VisitorRequestWebAPI.Controllers.AuthController",
+    "Method": "Login",
+    "RelativePath": "api/Auth/Login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "VisitorWebApi.Core.Models.LoginDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "VisitorRequestWebAPI.Controllers.VisitorController",
+    "Method": "AddRequest",
+    "RelativePath": "api/Visitor/AddRequest",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "VisitorWebApi.Core.Models.VisitorRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "VisitorRequestWebAPI.Controllers.VisitorController",
+    "Method": "ApproveRequest",
+    "RelativePath": "api/Visitor/ApproveRequest/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "VisitorRequestWebAPI.Controllers.VisitorController",
+    "Method": "DeleteRequest",
+    "RelativePath": "api/Visitor/DeleteRequest/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "VisitorRequestWebAPI.Controllers.VisitorController",
+    "Method": "GetAllRequests",
+    "RelativePath": "api/Visitor/GetAllRequests",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "VisitorRequestWebAPI.Controllers.VisitorController",
+    "Method": "GetPendingRequests",
+    "RelativePath": "api/Visitor/GetPendingRequests",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "VisitorRequestWebAPI.Controllers.VisitorController",
+    "Method": "GetRequestById",
+    "RelativePath": "api/Visitor/GetRequestById/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "VisitorRequestWebAPI.Controllers.VisitorController",
+    "Method": "RejectRequest",
+    "RelativePath": "api/Visitor/RejectRequest",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "VisitorRequestWebAPI.Controllers.RejectDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "VisitorRequestWebAPI.Controllers.VisitorController",
+    "Method": "UpdateRequest",
+    "RelativePath": "api/Visitor/UpdateRequest",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "VisitorWebApi.Core.Models.VisitorRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

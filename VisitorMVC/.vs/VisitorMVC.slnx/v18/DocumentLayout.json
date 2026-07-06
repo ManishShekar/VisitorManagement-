@@ -1,0 +1,297 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\TP-User\\Desktop\\VISITOR_PROJECT\\MVC\\VisitorMVC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9EF200FF-4DFF-9A70-5926-3BEB7EC3B875}|VisitorMVC\\VisitorMVC.csproj|c:\\users\\tp-user\\desktop\\visitor_project\\mvc\\visitormvc\\visitormvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EF200FF-4DFF-9A70-5926-3BEB7EC3B875}|VisitorMVC\\VisitorMVC.csproj|solutionrelative:visitormvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EF200FF-4DFF-9A70-5926-3BEB7EC3B875}|VisitorMVC\\VisitorMVC.csproj|c:\\users\\tp-user\\desktop\\visitor_project\\mvc\\visitormvc\\visitormvc\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9EF200FF-4DFF-9A70-5926-3BEB7EC3B875}|VisitorMVC\\VisitorMVC.csproj|solutionrelative:visitormvc\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EF200FF-4DFF-9A70-5926-3BEB7EC3B875}|VisitorMVC\\VisitorMVC.csproj|c:\\users\\tp-user\\desktop\\visitor_project\\mvc\\visitormvc\\visitormvc\\wwwroot\\js\\login.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{9EF200FF-4DFF-9A70-5926-3BEB7EC3B875}|VisitorMVC\\VisitorMVC.csproj|solutionrelative:visitormvc\\wwwroot\\js\\login.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EF200FF-4DFF-9A70-5926-3BEB7EC3B875}|VisitorMVC\\VisitorMVC.csproj|c:\\users\\tp-user\\desktop\\visitor_project\\mvc\\visitormvc\\visitormvc\\wwwroot\\js\\adminapproval.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{9EF200FF-4DFF-9A70-5926-3BEB7EC3B875}|VisitorMVC\\VisitorMVC.csproj|solutionrelative:visitormvc\\wwwroot\\js\\adminapproval.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EF200FF-4DFF-9A70-5926-3BEB7EC3B875}|VisitorMVC\\VisitorMVC.csproj|c:\\users\\tp-user\\desktop\\visitor_project\\mvc\\visitormvc\\visitormvc\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9EF200FF-4DFF-9A70-5926-3BEB7EC3B875}|VisitorMVC\\VisitorMVC.csproj|solutionrelative:visitormvc\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EF200FF-4DFF-9A70-5926-3BEB7EC3B875}|VisitorMVC\\VisitorMVC.csproj|c:\\users\\tp-user\\desktop\\visitor_project\\mvc\\visitormvc\\visitormvc\\views\\visitor\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9EF200FF-4DFF-9A70-5926-3BEB7EC3B875}|VisitorMVC\\VisitorMVC.csproj|solutionrelative:visitormvc\\views\\visitor\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EF200FF-4DFF-9A70-5926-3BEB7EC3B875}|VisitorMVC\\VisitorMVC.csproj|c:\\users\\tp-user\\desktop\\visitor_project\\mvc\\visitormvc\\visitormvc\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EF200FF-4DFF-9A70-5926-3BEB7EC3B875}|VisitorMVC\\VisitorMVC.csproj|solutionrelative:visitormvc\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EF200FF-4DFF-9A70-5926-3BEB7EC3B875}|VisitorMVC\\VisitorMVC.csproj|c:\\users\\tp-user\\desktop\\visitor_project\\mvc\\visitormvc\\visitormvc\\controllers\\visitorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EF200FF-4DFF-9A70-5926-3BEB7EC3B875}|VisitorMVC\\VisitorMVC.csproj|solutionrelative:visitormvc\\controllers\\visitorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EF200FF-4DFF-9A70-5926-3BEB7EC3B875}|VisitorMVC\\VisitorMVC.csproj|c:\\users\\tp-user\\desktop\\visitor_project\\mvc\\visitormvc\\visitormvc\\wwwroot\\js\\myrequests.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{9EF200FF-4DFF-9A70-5926-3BEB7EC3B875}|VisitorMVC\\VisitorMVC.csproj|solutionrelative:visitormvc\\wwwroot\\js\\myrequests.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EF200FF-4DFF-9A70-5926-3BEB7EC3B875}|VisitorMVC\\VisitorMVC.csproj|c:\\users\\tp-user\\desktop\\visitor_project\\mvc\\visitormvc\\visitormvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9EF200FF-4DFF-9A70-5926-3BEB7EC3B875}|VisitorMVC\\VisitorMVC.csproj|solutionrelative:visitormvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EF200FF-4DFF-9A70-5926-3BEB7EC3B875}|VisitorMVC\\VisitorMVC.csproj|c:\\users\\tp-user\\desktop\\visitor_project\\mvc\\visitormvc\\visitormvc\\views\\visitor\\adminapproval.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9EF200FF-4DFF-9A70-5926-3BEB7EC3B875}|VisitorMVC\\VisitorMVC.csproj|solutionrelative:visitormvc\\views\\visitor\\adminapproval.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EF200FF-4DFF-9A70-5926-3BEB7EC3B875}|VisitorMVC\\VisitorMVC.csproj|c:\\users\\tp-user\\desktop\\visitor_project\\mvc\\visitormvc\\visitormvc\\views\\visitor\\myrequests.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9EF200FF-4DFF-9A70-5926-3BEB7EC3B875}|VisitorMVC\\VisitorMVC.csproj|solutionrelative:visitormvc\\views\\visitor\\myrequests.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EF200FF-4DFF-9A70-5926-3BEB7EC3B875}|VisitorMVC\\VisitorMVC.csproj|c:\\users\\tp-user\\desktop\\visitor_project\\mvc\\visitormvc\\visitormvc\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9EF200FF-4DFF-9A70-5926-3BEB7EC3B875}|VisitorMVC\\VisitorMVC.csproj|solutionrelative:visitormvc\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EF200FF-4DFF-9A70-5926-3BEB7EC3B875}|VisitorMVC\\VisitorMVC.csproj|c:\\users\\tp-user\\desktop\\visitor_project\\mvc\\visitormvc\\visitormvc\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9EF200FF-4DFF-9A70-5926-3BEB7EC3B875}|VisitorMVC\\VisitorMVC.csproj|solutionrelative:visitormvc\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EF200FF-4DFF-9A70-5926-3BEB7EC3B875}|VisitorMVC\\VisitorMVC.csproj|c:\\users\\tp-user\\desktop\\visitor_project\\mvc\\visitormvc\\visitormvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EF200FF-4DFF-9A70-5926-3BEB7EC3B875}|VisitorMVC\\VisitorMVC.csproj|solutionrelative:visitormvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EF200FF-4DFF-9A70-5926-3BEB7EC3B875}|VisitorMVC\\VisitorMVC.csproj|c:\\users\\tp-user\\desktop\\visitor_project\\mvc\\visitormvc\\visitormvc\\wwwroot\\js\\create.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{9EF200FF-4DFF-9A70-5926-3BEB7EC3B875}|VisitorMVC\\VisitorMVC.csproj|solutionrelative:visitormvc\\wwwroot\\js\\create.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62215E02-9A5E-D88A-82E4-663118143D14}|VisitorMVC.Core\\VisitorMVC.Core.csproj|c:\\users\\tp-user\\desktop\\visitor_project\\mvc\\visitormvc\\visitormvc.core\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62215E02-9A5E-D88A-82E4-663118143D14}|VisitorMVC.Core\\VisitorMVC.Core.csproj|solutionrelative:visitormvc.core\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\TP-User\\Desktop\\VISITOR_PROJECT\\MVC\\VisitorMVC\\VisitorMVC\\Program.cs",
+              "RelativeDocumentMoniker": "VisitorMVC\\Program.cs",
+              "ToolTip": "C:\\Users\\TP-User\\Desktop\\VISITOR_PROJECT\\MVC\\VisitorMVC\\VisitorMVC\\Program.cs",
+              "RelativeToolTip": "VisitorMVC\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T03:34:54.066Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\TP-User\\Desktop\\VISITOR_PROJECT\\MVC\\VisitorMVC\\VisitorMVC\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "VisitorMVC\\Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\TP-User\\Desktop\\VISITOR_PROJECT\\MVC\\VisitorMVC\\VisitorMVC\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "VisitorMVC\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-24T19:46:41.798Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Login.js",
+              "DocumentMoniker": "C:\\Users\\TP-User\\Desktop\\VISITOR_PROJECT\\MVC\\VisitorMVC\\VisitorMVC\\wwwroot\\js\\Login.js",
+              "RelativeDocumentMoniker": "VisitorMVC\\wwwroot\\js\\Login.js",
+              "ToolTip": "C:\\Users\\TP-User\\Desktop\\VISITOR_PROJECT\\MVC\\VisitorMVC\\VisitorMVC\\wwwroot\\js\\Login.js",
+              "RelativeToolTip": "VisitorMVC\\wwwroot\\js\\Login.js",
+              "ViewState": "AgIAAD8AAAAAKjMzMzP7v0kAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-05-24T19:46:09.097Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "adminApproval.js",
+              "DocumentMoniker": "C:\\Users\\TP-User\\Desktop\\VISITOR_PROJECT\\MVC\\VisitorMVC\\VisitorMVC\\wwwroot\\js\\adminApproval.js",
+              "RelativeDocumentMoniker": "VisitorMVC\\wwwroot\\js\\adminApproval.js",
+              "ToolTip": "C:\\Users\\TP-User\\Desktop\\VISITOR_PROJECT\\MVC\\VisitorMVC\\VisitorMVC\\wwwroot\\js\\adminApproval.js",
+              "RelativeToolTip": "VisitorMVC\\wwwroot\\js\\adminApproval.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFkBAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-05-24T19:45:48.166Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\TP-User\\Desktop\\VISITOR_PROJECT\\MVC\\VisitorMVC\\VisitorMVC\\appsettings.json",
+              "RelativeDocumentMoniker": "VisitorMVC\\appsettings.json",
+              "ToolTip": "C:\\Users\\TP-User\\Desktop\\VISITOR_PROJECT\\MVC\\VisitorMVC\\VisitorMVC\\appsettings.json",
+              "RelativeToolTip": "VisitorMVC\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-24T19:12:35.699Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\TP-User\\Desktop\\VISITOR_PROJECT\\MVC\\VisitorMVC\\VisitorMVC\\Views\\Visitor\\Create.cshtml",
+              "RelativeDocumentMoniker": "VisitorMVC\\Views\\Visitor\\Create.cshtml",
+              "ToolTip": "C:\\Users\\TP-User\\Desktop\\VISITOR_PROJECT\\MVC\\VisitorMVC\\VisitorMVC\\Views\\Visitor\\Create.cshtml",
+              "RelativeToolTip": "VisitorMVC\\Views\\Visitor\\Create.cshtml",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAAAEgAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-26T09:21:00.727Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\TP-User\\Desktop\\VISITOR_PROJECT\\MVC\\VisitorMVC\\VisitorMVC\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "VisitorMVC\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\TP-User\\Desktop\\VISITOR_PROJECT\\MVC\\VisitorMVC\\VisitorMVC\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "VisitorMVC\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T19:12:41.339Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "VisitorController.cs",
+              "DocumentMoniker": "C:\\Users\\TP-User\\Desktop\\VISITOR_PROJECT\\MVC\\VisitorMVC\\VisitorMVC\\Controllers\\VisitorController.cs",
+              "RelativeDocumentMoniker": "VisitorMVC\\Controllers\\VisitorController.cs",
+              "ToolTip": "C:\\Users\\TP-User\\Desktop\\VISITOR_PROJECT\\MVC\\VisitorMVC\\VisitorMVC\\Controllers\\VisitorController.cs",
+              "RelativeToolTip": "VisitorMVC\\Controllers\\VisitorController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T19:20:08.165Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "myRequests.js",
+              "DocumentMoniker": "C:\\Users\\TP-User\\Desktop\\VISITOR_PROJECT\\MVC\\VisitorMVC\\VisitorMVC\\wwwroot\\js\\myRequests.js",
+              "RelativeDocumentMoniker": "VisitorMVC\\wwwroot\\js\\myRequests.js",
+              "ToolTip": "C:\\Users\\TP-User\\Desktop\\VISITOR_PROJECT\\MVC\\VisitorMVC\\VisitorMVC\\wwwroot\\js\\myRequests.js",
+              "RelativeToolTip": "VisitorMVC\\wwwroot\\js\\myRequests.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIgAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-05-24T19:46:14.118Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\TP-User\\Desktop\\VISITOR_PROJECT\\MVC\\VisitorMVC\\VisitorMVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "VisitorMVC\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\TP-User\\Desktop\\VISITOR_PROJECT\\MVC\\VisitorMVC\\VisitorMVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "VisitorMVC\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAiwG8AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-26T07:29:23.849Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AdminApproval.cshtml",
+              "DocumentMoniker": "C:\\Users\\TP-User\\Desktop\\VISITOR_PROJECT\\MVC\\VisitorMVC\\VisitorMVC\\Views\\Visitor\\AdminApproval.cshtml",
+              "RelativeDocumentMoniker": "VisitorMVC\\Views\\Visitor\\AdminApproval.cshtml",
+              "ToolTip": "C:\\Users\\TP-User\\Desktop\\VISITOR_PROJECT\\MVC\\VisitorMVC\\VisitorMVC\\Views\\Visitor\\AdminApproval.cshtml",
+              "RelativeToolTip": "VisitorMVC\\Views\\Visitor\\AdminApproval.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-26T09:20:44.439Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MyRequests.cshtml",
+              "DocumentMoniker": "C:\\Users\\TP-User\\Desktop\\VISITOR_PROJECT\\MVC\\VisitorMVC\\VisitorMVC\\Views\\Visitor\\MyRequests.cshtml",
+              "RelativeDocumentMoniker": "VisitorMVC\\Views\\Visitor\\MyRequests.cshtml",
+              "ToolTip": "C:\\Users\\TP-User\\Desktop\\VISITOR_PROJECT\\MVC\\VisitorMVC\\VisitorMVC\\Views\\Visitor\\MyRequests.cshtml",
+              "RelativeToolTip": "VisitorMVC\\Views\\Visitor\\MyRequests.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-26T06:19:40.759Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\TP-User\\Desktop\\VISITOR_PROJECT\\MVC\\VisitorMVC\\VisitorMVC\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "VisitorMVC\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\TP-User\\Desktop\\VISITOR_PROJECT\\MVC\\VisitorMVC\\VisitorMVC\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "VisitorMVC\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-24T19:46:46.855Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\TP-User\\Desktop\\VISITOR_PROJECT\\MVC\\VisitorMVC\\VisitorMVC\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "VisitorMVC\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "C:\\Users\\TP-User\\Desktop\\VISITOR_PROJECT\\MVC\\VisitorMVC\\VisitorMVC\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "VisitorMVC\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-24T19:48:35.614Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\TP-User\\Desktop\\VISITOR_PROJECT\\MVC\\VisitorMVC\\VisitorMVC\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "VisitorMVC\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\TP-User\\Desktop\\VISITOR_PROJECT\\MVC\\VisitorMVC\\VisitorMVC\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "VisitorMVC\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAAAFIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T19:12:47.301Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Create.js",
+              "DocumentMoniker": "C:\\Users\\TP-User\\Desktop\\VISITOR_PROJECT\\MVC\\VisitorMVC\\VisitorMVC\\wwwroot\\js\\Create.js",
+              "RelativeDocumentMoniker": "VisitorMVC\\wwwroot\\js\\Create.js",
+              "ToolTip": "C:\\Users\\TP-User\\Desktop\\VISITOR_PROJECT\\MVC\\VisitorMVC\\VisitorMVC\\wwwroot\\js\\Create.js",
+              "RelativeToolTip": "VisitorMVC\\wwwroot\\js\\Create.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAALcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-05-24T19:20:21.979Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\TP-User\\Desktop\\VISITOR_PROJECT\\MVC\\VisitorMVC\\VisitorMVC.Core\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "VisitorMVC.Core\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\TP-User\\Desktop\\VISITOR_PROJECT\\MVC\\VisitorMVC\\VisitorMVC.Core\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "VisitorMVC.Core\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T19:13:17.194Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

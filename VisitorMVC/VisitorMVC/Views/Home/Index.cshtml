@@ -1,0 +1,118 @@
+﻿@{
+    ViewData["Title"] = "jqGrid Test";
+}
+
+<link rel="stylesheet"
+      href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css" />
+
+<link rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/free-jqgrid@4.15.5/css/ui.jqgrid.min.css" />
+
+<h2>jqGrid Test</h2>
+
+<table id="grid"></table>
+
+<div id="pager"></div>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+<script src="https://code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/free-jqgrid@4.15.5/js/jquery.jqgrid.min.js"></script>
+
+<script>
+
+    $(document).ready(function () {
+
+   ;
+
+    $("#grid").jqGrid({
+
+    datatype: "local",
+
+    data: employees,
+
+    colModel: [
+
+    {
+    label: 'ID',
+    name: 'id',
+    width: 100
+    },
+
+    {
+    label: 'Name',
+    name: 'name',
+    width: 200
+    },
+
+    {
+    label: 'Email',
+    name: 'email',
+    width: 300
+    },
+    {
+    name: 'Actions',
+    formatter: actionFormatter,
+    width: 300
+    }
+    ],
+
+    viewrecords: true,
+
+    width: 700,
+
+    height: 250,
+
+    rowNum: 10,
+
+    pager: "#pager",
+
+
+    });
+
+    $("#grid").jqGrid('filterToolbar', {
+    stringResult: true,
+    searchOnEnter: false,
+    defaultSearch: "cn"
+    });
+
+    });
+
+    function actionFormatter(cellvalue, options, rowObject) {
+
+    return `
+    <div style="display:flex; gap:5px;">
+
+    <button
+    style="
+    padding:3px 8px;
+    font-size:12px;
+    height:30px;
+  
+    "
+    onclick="editRow(${rowObject.id})">
+
+    Edit
+
+    </button>
+
+    <button
+    style="
+    padding:3px 8px;
+    font-size:12px;
+    height:30px;
+
+    "
+    onclick="deleteRow(${rowObject.id})">
+
+    Delete
+
+    </button>
+
+    </div>
+    `;
+    }
+    
+
+</script>

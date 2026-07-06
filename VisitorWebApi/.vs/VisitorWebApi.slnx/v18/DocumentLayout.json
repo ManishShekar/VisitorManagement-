@@ -1,0 +1,297 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\TP-User\\Desktop\\VISITOR_PROJECT\\WebApi\\VisitorWebApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B8223083-5B4E-9643-C17E-FDC9903E4C8F}|VisitorWebApi\\VisitorWebApi.csproj|c:\\users\\tp-user\\desktop\\visitor_project\\webapi\\visitorwebapi\\visitorwebapi\\controllers\\visitorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8223083-5B4E-9643-C17E-FDC9903E4C8F}|VisitorWebApi\\VisitorWebApi.csproj|solutionrelative:visitorwebapi\\controllers\\visitorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CE5F819-1346-9109-5500-33BCBB79CDD9}|VisitorWebApi.Core\\VisitorWebApi.Core.csproj|c:\\users\\tp-user\\desktop\\visitor_project\\webapi\\visitorwebapi\\visitorwebapi.core\\models\\loginmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CE5F819-1346-9109-5500-33BCBB79CDD9}|VisitorWebApi.Core\\VisitorWebApi.Core.csproj|solutionrelative:visitorwebapi.core\\models\\loginmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CE5F819-1346-9109-5500-33BCBB79CDD9}|VisitorWebApi.Core\\VisitorWebApi.Core.csproj|c:\\users\\tp-user\\desktop\\visitor_project\\webapi\\visitorwebapi\\visitorwebapi.core\\models\\visitorrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CE5F819-1346-9109-5500-33BCBB79CDD9}|VisitorWebApi.Core\\VisitorWebApi.Core.csproj|solutionrelative:visitorwebapi.core\\models\\visitorrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B1A85EF-7581-4D01-6F82-9CF8D6029186}|VisitorWebApi.Data\\VisitorWebApi.Data.csproj|c:\\users\\tp-user\\desktop\\visitor_project\\webapi\\visitorwebapi\\visitorwebapi.data\\repositories\\visitorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B1A85EF-7581-4D01-6F82-9CF8D6029186}|VisitorWebApi.Data\\VisitorWebApi.Data.csproj|solutionrelative:visitorwebapi.data\\repositories\\visitorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B1A85EF-7581-4D01-6F82-9CF8D6029186}|VisitorWebApi.Data\\VisitorWebApi.Data.csproj|c:\\users\\tp-user\\desktop\\visitor_project\\webapi\\visitorwebapi\\visitorwebapi.data\\repositories\\loginrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B1A85EF-7581-4D01-6F82-9CF8D6029186}|VisitorWebApi.Data\\VisitorWebApi.Data.csproj|solutionrelative:visitorwebapi.data\\repositories\\loginrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CE5F819-1346-9109-5500-33BCBB79CDD9}|VisitorWebApi.Core\\VisitorWebApi.Core.csproj|c:\\users\\tp-user\\desktop\\visitor_project\\webapi\\visitorwebapi\\visitorwebapi.core\\interfaces\\iloginrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CE5F819-1346-9109-5500-33BCBB79CDD9}|VisitorWebApi.Core\\VisitorWebApi.Core.csproj|solutionrelative:visitorwebapi.core\\interfaces\\iloginrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8223083-5B4E-9643-C17E-FDC9903E4C8F}|VisitorWebApi\\VisitorWebApi.csproj|c:\\users\\tp-user\\desktop\\visitor_project\\webapi\\visitorwebapi\\visitorwebapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8223083-5B4E-9643-C17E-FDC9903E4C8F}|VisitorWebApi\\VisitorWebApi.csproj|solutionrelative:visitorwebapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8223083-5B4E-9643-C17E-FDC9903E4C8F}|VisitorWebApi\\VisitorWebApi.csproj|c:\\users\\tp-user\\desktop\\visitor_project\\webapi\\visitorwebapi\\visitorwebapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8223083-5B4E-9643-C17E-FDC9903E4C8F}|VisitorWebApi\\VisitorWebApi.csproj|solutionrelative:visitorwebapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8223083-5B4E-9643-C17E-FDC9903E4C8F}|VisitorWebApi\\VisitorWebApi.csproj|c:\\users\\tp-user\\desktop\\visitor_project\\webapi\\visitorwebapi\\visitorwebapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B8223083-5B4E-9643-C17E-FDC9903E4C8F}|VisitorWebApi\\VisitorWebApi.csproj|solutionrelative:visitorwebapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8223083-5B4E-9643-C17E-FDC9903E4C8F}|VisitorWebApi\\VisitorWebApi.csproj|c:\\users\\tp-user\\desktop\\visitor_project\\webapi\\visitorwebapi\\visitorwebapi\\visitorwebapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{B8223083-5B4E-9643-C17E-FDC9903E4C8F}|VisitorWebApi\\VisitorWebApi.csproj|solutionrelative:visitorwebapi\\visitorwebapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B1A85EF-7581-4D01-6F82-9CF8D6029186}|VisitorWebApi.Data\\VisitorWebApi.Data.csproj|c:\\users\\tp-user\\desktop\\visitor_project\\webapi\\visitorwebapi\\visitorwebapi.data\\dbconnectionfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B1A85EF-7581-4D01-6F82-9CF8D6029186}|VisitorWebApi.Data\\VisitorWebApi.Data.csproj|solutionrelative:visitorwebapi.data\\dbconnectionfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CE5F819-1346-9109-5500-33BCBB79CDD9}|VisitorWebApi.Core\\VisitorWebApi.Core.csproj|c:\\users\\tp-user\\desktop\\visitor_project\\webapi\\visitorwebapi\\visitorwebapi.core\\interfaces\\ivisitorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CE5F819-1346-9109-5500-33BCBB79CDD9}|VisitorWebApi.Core\\VisitorWebApi.Core.csproj|solutionrelative:visitorwebapi.core\\interfaces\\ivisitorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C9E1162-2E6D-B618-B2D6-9B42EB097050}|VisitorWebApi.Utilities\\VisitorWebApi.Utilities.csproj|c:\\users\\tp-user\\desktop\\visitor_project\\webapi\\visitorwebapi\\visitorwebapi.utilities\\visitorwebapi.utilities.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{6C9E1162-2E6D-B618-B2D6-9B42EB097050}|VisitorWebApi.Utilities\\VisitorWebApi.Utilities.csproj|solutionrelative:visitorwebapi.utilities\\visitorwebapi.utilities.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B1A85EF-7581-4D01-6F82-9CF8D6029186}|VisitorWebApi.Data\\VisitorWebApi.Data.csproj|c:\\users\\tp-user\\desktop\\visitor_project\\webapi\\visitorwebapi\\visitorwebapi.data\\visitorwebapi.data.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{4B1A85EF-7581-4D01-6F82-9CF8D6029186}|VisitorWebApi.Data\\VisitorWebApi.Data.csproj|solutionrelative:visitorwebapi.data\\visitorwebapi.data.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C9E1162-2E6D-B618-B2D6-9B42EB097050}|VisitorWebApi.Utilities\\VisitorWebApi.Utilities.csproj|c:\\users\\tp-user\\desktop\\visitor_project\\webapi\\visitorwebapi\\visitorwebapi.utilities\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C9E1162-2E6D-B618-B2D6-9B42EB097050}|VisitorWebApi.Utilities\\VisitorWebApi.Utilities.csproj|solutionrelative:visitorwebapi.utilities\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8223083-5B4E-9643-C17E-FDC9903E4C8F}|VisitorWebApi\\VisitorWebApi.csproj|c:\\users\\tp-user\\desktop\\visitor_project\\webapi\\visitorwebapi\\visitorwebapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B8223083-5B4E-9643-C17E-FDC9903E4C8F}|VisitorWebApi\\VisitorWebApi.csproj|solutionrelative:visitorwebapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C9E1162-2E6D-B618-B2D6-9B42EB097050}|VisitorWebApi.Utilities\\VisitorWebApi.Utilities.csproj|c:\\users\\tp-user\\desktop\\visitor_project\\webapi\\visitorwebapi\\visitorwebapi.utilities\\middleware\\apikeymiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C9E1162-2E6D-B618-B2D6-9B42EB097050}|VisitorWebApi.Utilities\\VisitorWebApi.Utilities.csproj|solutionrelative:visitorwebapi.utilities\\middleware\\apikeymiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LoginRepository.cs",
+              "DocumentMoniker": "C:\\Users\\TP-User\\Desktop\\VISITOR_PROJECT\\WebApi\\VisitorWebApi\\VisitorWebApi.Data\\Repositories\\LoginRepository.cs",
+              "RelativeDocumentMoniker": "VisitorWebApi.Data\\Repositories\\LoginRepository.cs",
+              "ToolTip": "C:\\Users\\TP-User\\Desktop\\VISITOR_PROJECT\\WebApi\\VisitorWebApi\\VisitorWebApi.Data\\Repositories\\LoginRepository.cs",
+              "RelativeToolTip": "VisitorWebApi.Data\\Repositories\\LoginRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T09:35:31.631Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LoginModel.cs",
+              "DocumentMoniker": "C:\\Users\\TP-User\\Desktop\\VISITOR_PROJECT\\WebApi\\VisitorWebApi\\VisitorWebApi.Core\\Models\\LoginModel.cs",
+              "RelativeDocumentMoniker": "VisitorWebApi.Core\\Models\\LoginModel.cs",
+              "ToolTip": "C:\\Users\\TP-User\\Desktop\\VISITOR_PROJECT\\WebApi\\VisitorWebApi\\VisitorWebApi.Core\\Models\\LoginModel.cs",
+              "RelativeToolTip": "VisitorWebApi.Core\\Models\\LoginModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T09:34:11.024Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "VisitorRepository.cs",
+              "DocumentMoniker": "C:\\Users\\TP-User\\Desktop\\VISITOR_PROJECT\\WebApi\\VisitorWebApi\\VisitorWebApi.Data\\Repositories\\VisitorRepository.cs",
+              "RelativeDocumentMoniker": "VisitorWebApi.Data\\Repositories\\VisitorRepository.cs",
+              "ToolTip": "C:\\Users\\TP-User\\Desktop\\VISITOR_PROJECT\\WebApi\\VisitorWebApi\\VisitorWebApi.Data\\Repositories\\VisitorRepository.cs",
+              "RelativeToolTip": "VisitorWebApi.Data\\Repositories\\VisitorRepository.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAgwMIAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T09:29:03.184Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "VisitorRequest.cs",
+              "DocumentMoniker": "C:\\Users\\TP-User\\Desktop\\VISITOR_PROJECT\\WebApi\\VisitorWebApi\\VisitorWebApi.Core\\Models\\VisitorRequest.cs",
+              "RelativeDocumentMoniker": "VisitorWebApi.Core\\Models\\VisitorRequest.cs",
+              "ToolTip": "C:\\Users\\TP-User\\Desktop\\VISITOR_PROJECT\\WebApi\\VisitorWebApi\\VisitorWebApi.Core\\Models\\VisitorRequest.cs",
+              "RelativeToolTip": "VisitorWebApi.Core\\Models\\VisitorRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T09:36:28.708Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "VisitorController.cs",
+              "DocumentMoniker": "C:\\Users\\TP-User\\Desktop\\VISITOR_PROJECT\\WebApi\\VisitorWebApi\\VisitorWebApi\\Controllers\\VisitorController.cs",
+              "RelativeDocumentMoniker": "VisitorWebApi\\Controllers\\VisitorController.cs",
+              "ToolTip": "C:\\Users\\TP-User\\Desktop\\VISITOR_PROJECT\\WebApi\\VisitorWebApi\\VisitorWebApi\\Controllers\\VisitorController.cs",
+              "RelativeToolTip": "VisitorWebApi\\Controllers\\VisitorController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABEAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T09:39:36.18Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ILoginRepository.cs",
+              "DocumentMoniker": "C:\\Users\\TP-User\\Desktop\\VISITOR_PROJECT\\WebApi\\VisitorWebApi\\VisitorWebApi.Core\\Interfaces\\ILoginRepository.cs",
+              "RelativeDocumentMoniker": "VisitorWebApi.Core\\Interfaces\\ILoginRepository.cs",
+              "ToolTip": "C:\\Users\\TP-User\\Desktop\\VISITOR_PROJECT\\WebApi\\VisitorWebApi\\VisitorWebApi.Core\\Interfaces\\ILoginRepository.cs",
+              "RelativeToolTip": "VisitorWebApi.Core\\Interfaces\\ILoginRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T09:33:55.311Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\TP-User\\Desktop\\VISITOR_PROJECT\\WebApi\\VisitorWebApi\\VisitorWebApi\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "VisitorWebApi\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\TP-User\\Desktop\\VISITOR_PROJECT\\WebApi\\VisitorWebApi\\VisitorWebApi\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "VisitorWebApi\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T09:39:19.531Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\TP-User\\Desktop\\VISITOR_PROJECT\\WebApi\\VisitorWebApi\\VisitorWebApi\\Program.cs",
+              "RelativeDocumentMoniker": "VisitorWebApi\\Program.cs",
+              "ToolTip": "C:\\Users\\TP-User\\Desktop\\VISITOR_PROJECT\\WebApi\\VisitorWebApi\\VisitorWebApi\\Program.cs",
+              "RelativeToolTip": "VisitorWebApi\\Program.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAAIUAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T09:39:48.408Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\TP-User\\Desktop\\VISITOR_PROJECT\\WebApi\\VisitorWebApi\\VisitorWebApi\\appsettings.json",
+              "RelativeDocumentMoniker": "VisitorWebApi\\appsettings.json",
+              "ToolTip": "C:\\Users\\TP-User\\Desktop\\VISITOR_PROJECT\\WebApi\\VisitorWebApi\\VisitorWebApi\\appsettings.json",
+              "RelativeToolTip": "VisitorWebApi\\appsettings.json",
+              "ViewState": "AgIAABkAAAAAAAAAAAAAADYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-24T09:41:05.284Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "VisitorWebApi.http",
+              "DocumentMoniker": "C:\\Users\\TP-User\\Desktop\\VISITOR_PROJECT\\WebApi\\VisitorWebApi\\VisitorWebApi\\VisitorWebApi.http",
+              "RelativeDocumentMoniker": "VisitorWebApi\\VisitorWebApi.http",
+              "ToolTip": "C:\\Users\\TP-User\\Desktop\\VISITOR_PROJECT\\WebApi\\VisitorWebApi\\VisitorWebApi\\VisitorWebApi.http",
+              "RelativeToolTip": "VisitorWebApi\\VisitorWebApi.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-05-27T04:04:00.302Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DbConnectionFactory.cs",
+              "DocumentMoniker": "C:\\Users\\TP-User\\Desktop\\VISITOR_PROJECT\\WebApi\\VisitorWebApi\\VisitorWebApi.Data\\DbConnectionFactory.cs",
+              "RelativeDocumentMoniker": "VisitorWebApi.Data\\DbConnectionFactory.cs",
+              "ToolTip": "C:\\Users\\TP-User\\Desktop\\VISITOR_PROJECT\\WebApi\\VisitorWebApi\\VisitorWebApi.Data\\DbConnectionFactory.cs",
+              "RelativeToolTip": "VisitorWebApi.Data\\DbConnectionFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwAMAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T09:26:42.208Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IVisitorRepository.cs",
+              "DocumentMoniker": "C:\\Users\\TP-User\\Desktop\\VISITOR_PROJECT\\WebApi\\VisitorWebApi\\VisitorWebApi.Core\\Interfaces\\IVisitorRepository.cs",
+              "RelativeDocumentMoniker": "VisitorWebApi.Core\\Interfaces\\IVisitorRepository.cs",
+              "ToolTip": "C:\\Users\\TP-User\\Desktop\\VISITOR_PROJECT\\WebApi\\VisitorWebApi\\VisitorWebApi.Core\\Interfaces\\IVisitorRepository.cs",
+              "RelativeToolTip": "VisitorWebApi.Core\\Interfaces\\IVisitorRepository.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAzwAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T09:34:19.239Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "VisitorWebApi.Utilities.csproj",
+              "DocumentMoniker": "C:\\Users\\TP-User\\Desktop\\VISITOR_PROJECT\\WebApi\\VisitorWebApi\\VisitorWebApi.Utilities\\VisitorWebApi.Utilities.csproj",
+              "RelativeDocumentMoniker": "VisitorWebApi.Utilities\\VisitorWebApi.Utilities.csproj",
+              "ToolTip": "C:\\Users\\TP-User\\Desktop\\VISITOR_PROJECT\\WebApi\\VisitorWebApi\\VisitorWebApi.Utilities\\VisitorWebApi.Utilities.csproj",
+              "RelativeToolTip": "VisitorWebApi.Utilities\\VisitorWebApi.Utilities.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-24T09:13:17.213Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "VisitorWebApi.Data.csproj",
+              "DocumentMoniker": "C:\\Users\\TP-User\\Desktop\\VISITOR_PROJECT\\WebApi\\VisitorWebApi\\VisitorWebApi.Data\\VisitorWebApi.Data.csproj",
+              "RelativeDocumentMoniker": "VisitorWebApi.Data\\VisitorWebApi.Data.csproj",
+              "ToolTip": "C:\\Users\\TP-User\\Desktop\\VISITOR_PROJECT\\WebApi\\VisitorWebApi\\VisitorWebApi.Data\\VisitorWebApi.Data.csproj",
+              "RelativeToolTip": "VisitorWebApi.Data\\VisitorWebApi.Data.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-24T09:12:29.467Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "TokenService.cs",
+              "DocumentMoniker": "C:\\Users\\TP-User\\Desktop\\VISITOR_PROJECT\\WebApi\\VisitorWebApi\\VisitorWebApi.Utilities\\Services\\TokenService.cs",
+              "RelativeDocumentMoniker": "VisitorWebApi.Utilities\\Services\\TokenService.cs",
+              "ToolTip": "C:\\Users\\TP-User\\Desktop\\VISITOR_PROJECT\\WebApi\\VisitorWebApi\\VisitorWebApi.Utilities\\Services\\TokenService.cs",
+              "RelativeToolTip": "VisitorWebApi.Utilities\\Services\\TokenService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T12:12:15.47Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\TP-User\\Desktop\\VISITOR_PROJECT\\WebApi\\VisitorWebApi\\VisitorWebApi\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "VisitorWebApi\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\TP-User\\Desktop\\VISITOR_PROJECT\\WebApi\\VisitorWebApi\\VisitorWebApi\\Properties\\launchSettings.json",
+              "RelativeToolTip": "VisitorWebApi\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-24T09:53:49.68Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ApiKeyMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\TP-User\\Desktop\\VISITOR_PROJECT\\WebApi\\VisitorWebApi\\VisitorWebApi.Utilities\\Middleware\\ApiKeyMiddleware.cs",
+              "RelativeDocumentMoniker": "VisitorWebApi.Utilities\\Middleware\\ApiKeyMiddleware.cs",
+              "ToolTip": "C:\\Users\\TP-User\\Desktop\\VISITOR_PROJECT\\WebApi\\VisitorWebApi\\VisitorWebApi.Utilities\\Middleware\\ApiKeyMiddleware.cs",
+              "RelativeToolTip": "VisitorWebApi.Utilities\\Middleware\\ApiKeyMiddleware.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAYwAUAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T09:37:36.107Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
